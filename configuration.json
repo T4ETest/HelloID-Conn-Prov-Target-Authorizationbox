@@ -1,0 +1,53 @@
+[
+  {
+    "defaultValue": "",
+    "key": "UserName",
+    "templateOptions": {
+      "description": "The UserName to connect to the API",
+      "label": "2Control UserName",
+      "required": true
+    },
+    "type": "input"
+  },
+  {
+    "defaultValue": "",
+    "key": "Token",
+    "templateOptions": {
+      "description": "The password to connect to the API",
+      "label": "2Control Password",
+      "required": true,
+      "type": "password"
+    },
+    "type": "input"
+  },
+  {
+    "defaultValue": "https://api.2-controlware.com",
+    "key": "BaseUrl",
+    "templateOptions": {
+      "description": "The URL to the API.",
+      "label": "2Control BaseUrl",
+      "required": true
+    },
+    "type": "input"
+  },
+  {
+    "defaultValue": "",
+    "key": "Database",
+    "templateOptions": {
+      "description": "The name of the database.",
+      "label": "Database",
+      "required": true
+    },
+    "type": "input"
+  },
+  {
+    "defaultValue": true,
+    "key": "IsDebug",
+    "templateOptions": {
+      "description": "When toggled, debug logging will be displayed",
+      "label": "Toggle debug logging",
+      "required": false
+    },
+    "type": "checkbox"
+  }
+]
